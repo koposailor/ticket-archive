@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공연 예매 아카이브</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🎭 공연 예매 아카이브</h1>
+<button id="themeBtn">🌙</button>
+</header>
+
+<section class="card">
+<textarea id="raw" placeholder="티켓링크 예매내역 전체 복붙"></textarea>
+<div class="row">
+<button onclick="parseInput()">불러오기</button>
+<button onclick="exportCSV()">CSV 내보내기</button>
+<button onclick="downloadJSON()">백업</button>
+<input id="importJson" type="file" accept=".json">
+</div>
+</section>
+
+<section class="card filters">
+<input id="search" placeholder="작품명 검색">
+<label><input type="checkbox" id="futureOnly"> 미래 일정만</label>
+<div id="summary"></div>
+</section>
+
+<div id="list"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
